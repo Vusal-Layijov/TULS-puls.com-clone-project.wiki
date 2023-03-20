@@ -28,12 +28,10 @@ When I'm on the /login page:
 ## As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
 
 ## As logged in or logged out user:
-* I want to be able to view all businesses
-* When I am on business page I want to be able to see all business details
-* I want to be able to see reviews
-* Can make search with filters
+* I want to be able to view all services
+* I want to be able to book service
+* I can add review to service
 ## As logged in user:
-* I want to be able to create a new business
-* Update my business
-* Delete my business
-* Add a review, delete a review
+* I want to be able to create a new service
+* Update my service
+* Delete my service
