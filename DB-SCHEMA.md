@@ -1,0 +1,1 @@
+![DB SCHEMA](https://drawsql.app/teams/vusal007/diagrams/project)
