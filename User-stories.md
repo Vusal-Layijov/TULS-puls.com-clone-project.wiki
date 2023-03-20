@@ -30,7 +30,7 @@ When I'm on the /login page:
 ## As logged in or logged out user:
 * I want to be able to view all services
 * I want to be able to book service
-* I can add review to service
+* I can update and delete my booking
 ## As logged in user:
 * I want to be able to create a new service
 * Update my service
