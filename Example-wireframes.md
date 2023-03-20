@@ -15,7 +15,8 @@ Font Family: Google Fonts "Nunito", , "Sans-Serif"
 ## Create Service
 <img width="1323" alt="Screen Shot 2023-03-20 at 1 30 45 PM" src="https://user-images.githubusercontent.com/98877088/226461114-52dc676b-af75-44af-bede-5988f809a240.png">
 ## Create Service Form
-![Screen Shot 2023-03-20 at 4 04 35 PM](https://user-images.githubusercontent.com/98877088/226484631-0b9a2488-456a-4a4a-bba5-9f23f51e072f.png)
+![service](https://user-images.githubusercontent.com/98877088/226484760-7294e7e1-4383-4dd8-ac0f-038ff5bbc454.png)
+
 
 # Delete Service
 <img width="601" alt="Screen Shot 2023-03-20 at 1 53 22 PM" src="https://user-images.githubusercontent.com/98877088/226463767-2aaa59f7-e66d-4c7f-80df-232893cd1864.png">
