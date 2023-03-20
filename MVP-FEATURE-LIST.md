@@ -5,7 +5,7 @@
 * Logged in users are directed to their home feed where posts made by other users are shown.
 * Logged out users are directed to a splash page asking them to login again.
 # 2.Hosting on render.com
-# 3.Posts
+# 3.Services
 * Logged in users can create services
 * Logged in users can edit and delete their own services.
 * All users can view other users' services
