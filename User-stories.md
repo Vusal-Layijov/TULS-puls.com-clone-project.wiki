@@ -29,9 +29,17 @@ When I'm on the /login page:
 
 ## As logged in or logged out user:
 * I want to be able to view all services
-* I want to be able to book service
-* I can update and delete my booking
+## As a logged in user When I enter invalid data on the create service form:
+* I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries
 ## As logged in user:
 * I want to be able to create a new service
-* Update my service
-* Delete my service
+* I want to see my services on my user dashboard also visible services page
+* I want to be able to update details about the services I offer
+* I want to be able to delete a service if I no longer offer it.
+## When I enter invalid data on the book service form:
+* I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries
+## As logged in user:
+* I want to be able to book a service
+* I want to see my bookings on my user dashboard
+* I want to be able to update booking if I want to change it
+* I want to be able to delete a booking if I no longer need it.
